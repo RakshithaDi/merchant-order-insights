@@ -1,0 +1,33 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "merchant-order-insights",
+          "appId": "1:691848901352:android:71ce68694028d40efccf5d",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "merchant-order-insights",
+          "appId": "1:691848901352:ios:6c070fd70a3d8ab6fccf5d",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "merchant-order-insights",
+          "configurations": {
+            "android": "1:691848901352:android:71ce68694028d40efccf5d",
+            "ios": "1:691848901352:ios:6c070fd70a3d8ab6fccf5d"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}

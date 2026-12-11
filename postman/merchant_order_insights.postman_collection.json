@@ -1,0 +1,88 @@
+{
+  "info": {
+    "name": "Merchant Order Insights",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://127.0.0.1:8088" },
+    { "key": "orderId", "value": "ord-002" }
+  ],
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"merchant@curfox.lk\",\n  \"password\": \"Password123\"\n}"
+        },
+        "url": "{{baseUrl}}/auth/login"
+      }
+    },
+    {
+      "name": "Forgot password",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"merchant@curfox.lk\"\n}"
+        },
+        "url": "{{baseUrl}}/auth/forgot-password"
+      }
+    },
+    {
+      "name": "Order statistics",
+      "request": { "method": "GET", "url": "{{baseUrl}}/dashboard/orders" }
+    },
+    {
+      "name": "Finance statistics",
+      "request": { "method": "GET", "url": "{{baseUrl}}/dashboard/finance" }
+    },
+    {
+      "name": "Status statistics",
+      "request": { "method": "GET", "url": "{{baseUrl}}/dashboard/status" }
+    },
+    {
+      "name": "List orders",
+      "request": { "method": "GET", "url": "{{baseUrl}}/orders" }
+    },
+    {
+      "name": "List confirmed orders",
+      "request": { "method": "GET", "url": "{{baseUrl}}/orders?status=confirmed" }
+    },
+    {
+      "name": "Order details",
+      "request": { "method": "GET", "url": "{{baseUrl}}/orders/{{orderId}}" }
+    },
+    {
+      "name": "Add remark",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"remark\": \"Customer asked for evening delivery\",\n  \"tags\": \"Delivery\"\n}"
+        },
+        "url": "{{baseUrl}}/orders/{{orderId}}/remarks"
+      }
+    },
+    {
+      "name": "Update order status",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"delivered\"\n}"
+        },
+        "url": "{{baseUrl}}/orders/{{orderId}}/status"
+      }
+    },
+    {
+      "name": "Track order",
+      "request": { "method": "GET", "url": "{{baseUrl}}/orders/{{orderId}}/tracking" }
+    }
+  ]
+}

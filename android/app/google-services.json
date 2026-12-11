@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "691848901352",
+    "project_id": "merchant-order-insights",
+    "storage_bucket": "merchant-order-insights.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691848901352:android:71ce68694028d40efccf5d",
+        "android_client_info": {
+          "package_name": "lk.curfox.merchant_order_insights"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLMWYIDwjE6W8Umz3Gcg20n0MOcIXdbj0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
